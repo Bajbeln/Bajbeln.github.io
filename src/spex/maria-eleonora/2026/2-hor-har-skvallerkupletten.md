@@ -20,7 +20,7 @@ Skvaller gör mig glad
 **Bente**
 Hör här, drottningen är knäpp
 Ja, hon hänger läpp
-Håller hjärtat i ett stenhårt grep it p
+Håller hjärtat i ett stenhårt grepp
 
 **Anna**
 Min moster, hon driver på
