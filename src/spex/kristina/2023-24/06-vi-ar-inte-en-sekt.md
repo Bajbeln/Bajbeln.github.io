@@ -1,5 +1,5 @@
 ---
-title: '6. Vi är inte en sekt'
+title: '[KRI 15] Vi är inte en sekt'
 melody: 'Bögarnas fel – Grotesco'
 spex: kristina-2023-24
 order: 6

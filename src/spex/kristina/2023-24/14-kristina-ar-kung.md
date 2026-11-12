@@ -1,5 +1,5 @@
 ---
-title: '14. Kristina är kung'
+title: '[KRI 18] Kristina är kung'
 melody: 'Crazy in love - Beyoncé'
 spex: kristina-2023-24
 order: 14

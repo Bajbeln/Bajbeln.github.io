@@ -1,5 +1,5 @@
 ---
-title: '9. Rätt-visan'
+title: '[KRI 17] Rätt-visan (vt24)'
 melody: 'Zwampen – Electric Banana Band'
 spex: kristina-2023-24
 order: 9

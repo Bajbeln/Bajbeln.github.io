@@ -1,5 +1,5 @@
 ---
-title: '8. Jag vill bestämma själv'
+title: '[KRI ?] Jag vill bestämma själv'
 melody: '(Du är så) Yeah Yeah, Wow Wow – Martin Svensson'
 spex: kristina-2023-24
 order: 8

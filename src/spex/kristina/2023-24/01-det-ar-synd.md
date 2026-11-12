@@ -1,5 +1,5 @@
 ---
-title: '1. Det är synd'
+title: '[KRI 14] Det är synd'
 melody: 'Fyllevisan - Kraja'
 spex: kristina-2023-24
 order: 1

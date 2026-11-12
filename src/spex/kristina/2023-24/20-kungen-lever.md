@@ -1,5 +1,5 @@
 ---
-title: '20. Kungen lever'
+title: '[KRI 21] Kungen lever'
 melody: 'Marcia Carolus Rex'
 spex: kristina-2023-24
 order: 20

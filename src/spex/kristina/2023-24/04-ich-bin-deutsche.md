@@ -1,5 +1,5 @@
 ---
-title: '4. Ich Bin Deutsche'
+title: '[KRI ?] Ich Bin Deutsche'
 melody: 'Marcia Carolus Rex'
 spex: kristina-2023-24
 order: 4

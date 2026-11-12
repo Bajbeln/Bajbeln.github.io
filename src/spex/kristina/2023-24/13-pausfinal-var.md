@@ -1,5 +1,5 @@
 ---
-title: '13. Pausfinal (vår)'
+title: '[KRI 18] Pausfinal (vt24)'
 melody: 'Work this out – High school musical cast'
 spex: kristina-2023-24
 order: 13

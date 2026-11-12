@@ -1,5 +1,5 @@
 ---
-title: '11. Filosofikuplett'
+title: '[KRI ?] Filosofikuplett'
 melody: 'After sailing to this island - ur Gondoliers'
 spex: kristina-2023-24
 order: 11

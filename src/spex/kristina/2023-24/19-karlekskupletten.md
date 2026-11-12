@@ -1,5 +1,5 @@
 ---
-title: '19. Kärlekskupletten'
+title: '[KRI 21] Kärlekskupletten vt24'
 melody: 'Lay your love on me – BWO'
 spex: kristina-2023-24
 order: 19

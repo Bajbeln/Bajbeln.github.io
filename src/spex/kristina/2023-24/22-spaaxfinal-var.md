@@ -1,5 +1,5 @@
 ---
-title: '22. Spääxfinal (vår)'
+title: '[KRI 22] Spääxfinal vt24'
 melody: 'Sjung hallelujah – Carola Häggkvist'
 spex: kristina-2023-24
 order: 22

@@ -23,7 +23,7 @@
 ## Kvalitetssäkring
 - [ ] Korrläs alla spex - automatiskt flaggade "fel" finns i `/docs/songtext-quality-control`
 - [ ] [CXI 6] Invokation till Pelle Andersson - måste kontrolleras (radbryt, finns i del2)
-- [ ] Ersätt låtnummer med hänvisningar till bajbelsidor för Kristina 2023/24
+- [ ] Ta beslut gällande vilka kupletter som ska sparas från Kristina 2023/24
 - [ ] stalin-10 måste kontrolleras
 - [ ] ett lyckligt slut i favoriter - fixa?
 
@@ -39,3 +39,4 @@
 - [x] Lägga till en service worker för offlinebruk
 - [x] Lägga till ett formulär för att föreslå funktioner/rapportera buggar etc.
 - [x] Lägga till browser-level tests (Playwright smoke suite) för Search from the homepage, Search result expansion and scrolling, Copying a song link, Random song navigation, Dark mode persistence, Offline fallback/service-worker behavior
+- [x] Ersätt låtnummer med hänvisningar till bajbelsidor för Kristina 2023/24

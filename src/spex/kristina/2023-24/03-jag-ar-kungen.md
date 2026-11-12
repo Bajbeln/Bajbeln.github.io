@@ -1,5 +1,5 @@
 ---
-title: '3. Jag är kungen'
+title: '[KRI ?] Jag är kungen'
 melody: 'Marcia Carolus Rex'
 spex: kristina-2023-24
 order: 3

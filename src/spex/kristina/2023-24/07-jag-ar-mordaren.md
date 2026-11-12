@@ -1,5 +1,5 @@
 ---
-title: '7. Jag är mördaren'
+title: '[KRI 16] Jag är mördaren'
 melody: 'Problematic – Bo Burnham'
 spex: kristina-2023-24
 order: 7

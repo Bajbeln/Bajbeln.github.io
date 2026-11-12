@@ -1,5 +1,5 @@
 ---
-title: '12. Pausfinal (höst)'
+title: '[KRI ?] Pausfinal (höst)'
 melody: 'Finalen ur Tiggarstudenterna'
 spex: kristina-2023-24
 order: 12

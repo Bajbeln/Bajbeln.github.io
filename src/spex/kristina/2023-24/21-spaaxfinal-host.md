@@ -1,5 +1,5 @@
 ---
-title: '21. Spääxfinal (höst)'
+title: '[KRI 22] Spääxfinal ht23'
 melody: "I don't feel like dancing – Scissor Sisters"
 spex: kristina-2023-24
 order: 21

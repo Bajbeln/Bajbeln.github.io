@@ -1,5 +1,5 @@
 ---
-title: '16. Oxenstiernas klagan (höst)'
+title: '[KRI 19] Oxenstiernas klagan vt24'
 melody: "I was made for lovin' you – Kiss"
 spex: kristina-2023-24
 order: 16

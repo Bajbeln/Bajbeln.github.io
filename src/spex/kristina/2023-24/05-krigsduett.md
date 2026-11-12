@@ -1,5 +1,5 @@
 ---
-title: '5. Krigsduett'
+title: '[KRI ?] Krigsduett'
 melody: 'Uvertyren till William Tell'
 spex: kristina-2023-24
 order: 5

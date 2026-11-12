@@ -1,5 +1,5 @@
 ---
-title: '10. Jag är Wallenstein'
+title: '[KRI 17] Jag är Wallenstein'
 melody: "When you're good to mama – Queen Latifah"
 spex: kristina-2023-24
 order: 10
