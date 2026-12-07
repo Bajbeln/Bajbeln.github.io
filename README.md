@@ -10,7 +10,7 @@
 Tillgänglig på [bajbeln.github.io](https://bajbeln.github.io/)
 
 ## Kontakt/förslag
-I [denna enkät](https://forms.gle/xMGhpRM44DPYhipG7) kan du fylla i om du tycker att något saknas, fungerar mindre bra eller bara borde läggas till i Sajber-Bajbeln! På [todo](https://github.com/Bajbeln/Bajbeln.github.io/blob/main/todo) finns idéer och tankar som redan finns hos oss.
+På [todo](https://github.com/Bajbeln/Bajbeln.github.io/blob/main/todo) finns idéer och tankar som redan finns hos oss.
 
 ## Låtar
 
